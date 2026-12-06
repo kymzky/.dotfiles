@@ -1,6 +1,6 @@
 return {
 	"lukas-reineke/indent-blankline.nvim",
-	tag = "v3.11.0",
+	tag = "v3.11.1",
 	main = "ibl",
 	---@module "ibl"
 	event = "BufReadPost",
