@@ -1,6 +1,6 @@
 return {
 	"echasnovski/mini.pairs",
-	tag = "v0.18.0",
+	tag = "v0.19.0",
 	event = "InsertEnter",
 	config = function()
 		require("mini.pairs").setup()
